@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>btwmp3 // Fullstack & Systems Dev</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Canvas для интерактивного фона -->
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="wrapper">
+        
+        <!-- ЛЕВАЯ КОЛОНКА (SIDEBAR) -->
+        <aside class="sidebar">
+            <div class="profile-avatar">
+                <img src="assets/avatar.jfif" alt="btwmp3 Avatar" onerror="this.src='https://github.com/btwmp3.png'">
+            </div>
+            
+            <div class="profile-header">
+                <h1>btwmp3</h1>
+                <span class="username">@btwmp3</span>
+            </div>
+
+            <div class="status-badge">
+                <span class="pulse"></span> Open for projects & collab
+            </div>
+
+            <div class="profile-bio">
+                Fullstack & Systems Developer. Building high-performance async backends, Telegram bots with AI integration, and modern web apps.
+            </div>
+
+            <div class="contacts-block">
+                <a href="https://discordapp.com/users/btwmp3" target="_blank" class="contact-card">
+                    <span class="contact-tag">DS</span>
+                    <span>Discord</span>
+                </a>
+                <a href="https://github.com/btwmp3" target="_blank" class="contact-card">
+                    <span class="contact-tag">GH</span>
+                    <span>GitHub</span>
+                </a>
+                <a href="mailto:btw.mp3@gmail.com" class="contact-card">
+                    <span class="contact-tag">@</span>
+                    <span>btw.mp3@gmail.com</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- ПРАВАЯ КОЛОНКА (MAIN CONTENT) -->
+        <main class="main-content">
+            
+            <!-- ТЕРМИНАЛ -->
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="dots">
+                        <div class="dot dot-red"></div>
+                        <div class="dot dot-yellow"></div>
+                        <div class="dot dot-green"></div>
+                    </div>
+                    <span class="terminal-title">bash - btwmp3@dev:~ (type 'help')</span>
+                </div>
+                <div class="terminal-body" id="typewriter-body"></div>
+                <div class="terminal-input-line">
+                    <span class="prompt">btwmp3@dev:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" placeholder="Type command...">
+                </div>
+            </div>
+
+            <!-- ПРОЕКТЫ -->
+            <section id="projects">
+                <!-- ПРОЕКТЫ -->
+            <section id="projects">
+                <h2>Featured Projects</h2>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Enterprise B2B Auth Service -->
+                    <div class="project-card">
+                        <div class="card-glow"></div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Enterprise B2B Auth & Policy Service</h3>
+                                <span class="project-status">Active</span>
+                            </div>
+                            <p>Multi-tenant микросервис аутентификации и авторизации с гибкой гибридной моделью контроля доступа (RBAC + ABAC). Реализует Tenant isolation, динамические правила доступа, JWT-авторизацию и миграции Alembic.</p>
+                            <div class="tags">
+                                <span class="tag">Python 3.11+</span>
+                                <span class="tag">FastAPI</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">SQLAlchemy 2.0</span>
+                                <span class="tag">Alembic</span>
+                                <span class="tag">PyJWT</span>
+                                <span class="tag">Docker</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/btwmp3/enterprise_auth" target="_blank" class="project-link">GitHub Repo →</a>
+                        </div>
+                    </div>
+
+                    <!-- Business RAG Bot -->
+                    <div class="project-card">
+                        <div class="card-glow"></div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Business RAG Bot</h3>
+                                <span class="project-status">Active</span>
+                            </div>
+                            <p>Асинхронный Telegram-бот с RAG-архитектурой для бизнеса. Отвечает на вопросы строго по внутренней документации (PDF/TXT), полностью исключая галлюцинации ИИ. Включает Streamlit UI для отладки базы знаний и локальные эмбеддинги (rubert-tiny2).</p>
+                            <div class="tags">
+                                <span class="tag">Python 3.11+</span>
+                                <span class="tag">aiogram 3</span>
+                                <span class="tag">Gemini 1.5 Flash</span>
+                                <span class="tag">ChromaDB</span>
+                                <span class="tag">rubert-tiny2</span>
+                                <span class="tag">Streamlit</span>
+                                <span class="tag">Docker</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/btwmp3/rag-business_bot" target="_blank" class="project-link">GitHub Repo →</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer>
+                <p>© 2026 btwmp3 // Crafted with code & passion</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
